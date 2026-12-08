@@ -11,14 +11,14 @@ window.STYLE_BITES_PRODUCTS = [
     "price": 15,
     "category": "amenities",
     "image": "assets/product-shower-cap.jpeg",
-    "imageFit": "contain"
+    "imageFit": "cover-lower"
   },
   {
     "name": "Sanitary Bag",
     "price": 15,
     "category": "amenities",
     "image": "assets/product-sanitary-bag.jpeg",
-    "imageFit": "contain"
+    "imageFit": "cover-lower"
   },
   {
     "name": "Bathroom Towels",

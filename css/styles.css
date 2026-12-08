@@ -18,3 +18,10 @@
 /* Homepage shower cap card: frame the package closer while retaining its full silhouette. */
 .featured-shower-cap-image{object-fit:cover;object-position:center 72%;padding:0}
 
+
+/* Catalog image framing: taller cards give product silhouettes more room. */
+#product-grid .product-image-wrap{height:260px}
+#product-grid .product-image--cover-lower{object-fit:cover;object-position:center 72%}
+#product-grid .product-image--contain-zoom{transform:scale(1.1)}
+@media(max-width:650px){#product-grid .product-image-wrap{height:230px}}
+
