@@ -74,8 +74,8 @@ window.STYLE_BITES_PRODUCTS = [
     "name": "Conditioner 30ml Tube",
     "price": 34,
     "category": "amenities",
-    "image": "assets/style-bites-4.jpeg",
-    "imageFit": "cover"
+    "image": "assets/product-conditioner-30ml.jpeg",
+    "imageFit": "contain"
   },
   {
     "name": "Sewing Kit",
@@ -88,15 +88,15 @@ window.STYLE_BITES_PRODUCTS = [
     "name": "Hair Shampoo 30ml Tube",
     "price": 34,
     "category": "amenities",
-    "image": "assets/product-hair-shampoo-30ml.jpg",
-    "imageFit": "contain-zoom"
+    "image": "assets/product-hair-shampoo-30ml-replacement.jpeg",
+    "imageFit": "contain"
   },
   {
     "name": "Hair Shower gel 30ml Tube",
     "price": 34,
     "category": "amenities",
-    "image": "assets/product-shower-gel-30ml.jpg",
-    "imageFit": "contain-zoom"
+    "image": "assets/product-shower-gel-30ml-replacement.jpeg",
+    "imageFit": "cover"
   },
   {
     "name": "Round Pleated Soap 25gms",
@@ -134,17 +134,10 @@ window.STYLE_BITES_PRODUCTS = [
     "imageFit": "contain-zoom"
   },
   {
-    "name": "Anchor Toothpaste",
-    "price": 22.5,
-    "category": "amenities",
-    "image": "assets/style-bites-3.jpeg",
-    "imageFit": "cover"
-  },
-  {
     "name": "Terry Sleepers",
     "price": 220,
     "category": "linen",
-    "image": "assets/product-woollen-slipper.jpeg",
+    "image": "assets/product-terry-slippers.jpeg",
     "imageFit": "contain"
   },
   {
