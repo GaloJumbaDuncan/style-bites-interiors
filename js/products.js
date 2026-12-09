@@ -172,7 +172,7 @@ window.STYLE_BITES_PRODUCTS = [
     "name": "Shower Gel 20lts",
     "price": 6800,
     "category": "amenities",
-    "image": "assets/product-shower-gel-20l.jpg",
+    "image": "assets/product-shower-gel-20l.png",
     "imageFit": "contain-zoom"
   },
   {
